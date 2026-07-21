@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+chromadb
+openai
+python-jose[cryptography]  # JWT
+pytest
+python-dotenv
